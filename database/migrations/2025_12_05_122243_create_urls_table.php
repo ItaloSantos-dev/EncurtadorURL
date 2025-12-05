@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
             $table->text('long_url');
             $table->text('slug');
+            $table->text('hash');
             $table->timestamps();
         });
     }
